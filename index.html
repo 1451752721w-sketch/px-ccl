@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>CCL 品牌半轴宣传片</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;overflow:hidden;font-family:'PingFang SC','Microsoft YaHei',sans-serif}
+.hf-scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;pointer-events:none}
+.s1-bg{position:absolute;inset:0;background:radial-gradient(ellipse at center,#1a1a2e 0%,#0a0a0f 100%)}
+.s1-logo{width:180px;height:180px;border:3px solid #c8a84e;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#1a1a2e 0%,#2a2a3e 100%);box-shadow:0 0 60px rgba(200,168,78,0.3),0 0 120px rgba(200,168,78,0.1);margin-bottom:40px}
+.s1-logo-text{font-size:60px;font-weight:900;background:linear-gradient(135deg,#c8a84e,#f0d68a,#c8a84e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:8px}
+.s1-title{font-size:52px;font-weight:700;background:linear-gradient(135deg,#e8d5a3,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:12px;margin-bottom:16px}
+.s1-subtitle{font-size:20px;color:rgba(200,168,78,0.8);letter-spacing:6px}
+.s1-tagline{font-size:16px;color:rgba(255,255,255,0.4);letter-spacing:4px;margin-top:40px}
+.s1-particle{position:absolute;border-radius:50%;background:#c8a84e}
+.s2-bg{position:absolute;inset:0;background:linear-gradient(180deg,#0d0d1a 0%,#1a1a2e 50%,#0d0d1a 100%)}
+.s2-title{font-size:36px;font-weight:700;color:#c8a84e;letter-spacing:8px;margin-bottom:50px}
+.s2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:900px;width:90%}
+.s2-card{background:rgba(255,255,255,0.03);border:1px solid rgba(200,168,78,0.15);border-radius:16px;padding:30px 20px;text-align:center;backdrop-filter:blur(10px)}
+.s2-icon{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px}
+.s2-icon.forging{background:rgba(255,100,50,0.15);border:1px solid rgba(255,100,50,0.3)}
+.s2-icon.heat{background:rgba(255,200,50,0.15);border:1px solid rgba(255,200,50,0.3)}
+.s2-icon.machining{background:rgba(50,150,255,0.15);border:1px solid rgba(50,150,255,0.3)}
+.s2-icon.detect{background:rgba(50,255,150,0.15);border:1px solid rgba(50,255,150,0.3)}
+.s2-icon.assembly{background:rgba(200,100,255,0.15);border:1px solid rgba(200,100,255,0.3)}
+.s2-icon.coating{background:rgba(255,150,50,0.15);border:1px solid rgba(255,150,50,0.3)}
+.s2-card-label{font-size:18px;font-weight:600;color:#fff;margin-bottom:8px}
+.s2-card-desc{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+.s2-progress{margin-top:40px;width:90%;max-width:800px}
+.s2-progress-bar{height:3px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden}
+.s2-progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#c8a84e,#f0d68a);border-radius:2px}
+.s2-step-label{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:rgba(255,255,255,0.3)}
+.s3-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(200,168,78,0.05) 0%,transparent 70%),linear-gradient(180deg,#0a0a0f 0%,#111122 100%)}
+.s3-title{font-size:36px;font-weight:700;color:#c8a84e;letter-spacing:8px;margin-bottom:40px}
+.s3-content{display:flex;gap:60px;align-items:center;max-width:1000px;width:90%}
+.s3-product{flex-shrink:0;width:280px;height:280px;background:linear-gradient(135deg,#1a1a2e,#2a2a3e);border:2px solid rgba(200,168,78,0.3);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 80px rgba(200,168,78,0.1);overflow:hidden;padding:0}
+.s3-list{flex:1;display:flex;flex-direction:column;gap:20px}
+.s3-item{display:flex;align-items:flex-start;gap:16px;padding:18px 24px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:12px;opacity:0;transform:translateX(30px)}
+.s3-item-icon{width:40px;height:40px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}
+.s3-item-icon.str{background:rgba(255,80,80,0.15);border:1px solid rgba(255,80,80,0.3)}
+.s3-item-icon.wear{background:rgba(255,200,50,0.15);border:1px solid rgba(255,200,50,0.3)}
+.s3-item-icon.life{background:rgba(50,255,150,0.15);border:1px solid rgba(50,255,150,0.3)}
+.s3-item-icon.precise{background:rgba(50,150,255,0.15);border:1px solid rgba(50,150,255,0.3)}
+.s3-item-icon.weight{background:rgba(200,100,255,0.15);border:1px solid rgba(200,100,255,0.3)}
+.s3-item-text h4{font-size:18px;font-weight:600;color:#fff;margin-bottom:4px}
+.s3-item-text p{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.6}
+.s4-bg{position:absolute;inset:0;background:linear-gradient(180deg,#0a0a0f 0%,#151528 100%)}
+.s4-title{font-size:36px;font-weight:700;color:#c8a84e;letter-spacing:8px;margin-bottom:50px}
+.s4-package-container{display:flex;gap:40px;align-items:center;max-width:1000px;width:90%}
+/* ★ 第四页盒子改大，图片完整显示 */
+.s4-box{width:400px;height:300px;flex-shrink:0;border:2px solid rgba(200,168,78,0.4);border-radius:16px;overflow:hidden;padding:0;box-shadow:0 0 60px rgba(200,168,78,0.1);background:#12121f}
+.s4-info{flex:1;display:flex;flex-direction:column;gap:16px}
+.s4-info-item{display:flex;align-items:center;gap:12px;padding:14px 18px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);border-radius:10px;opacity:0;transform:translateX(20px)}
+.s4-info-item .icon{font-size:22px}
+.s4-info-item .text{font-size:14px;color:rgba(255,255,255,0.6)}
+.s4-info-item .text strong{color:#c8a84e}
+.hf-nav{position:fixed;bottom:40px;left:50%;transform:translateX(-50%);display:flex;gap:14px;z-index:100}
+.hf-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.15);border:none;cursor:pointer;transition:all 0.3s}
+.hf-dot.active{background:#c8a84e;box-shadow:0 0 12px rgba(200,168,78,0.5);width:30px;border-radius:5px}
+.hf-cta{position:fixed;bottom:80px;right:40px;z-index:100;padding:12px 28px;background:linear-gradient(135deg,#c8a84e,#a8882e);border:none;border-radius:30px;color:#1a1a2e;font-size:14px;font-weight:700;letter-spacing:2px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity 0.5s}
+.hf-cta.show{opacity:1;pointer-events:auto}
+.hf-timeline{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;background:rgba(255,255,255,0.05)}
+.hf-timeline-fill{height:100%;width:0%;background:linear-gradient(90deg,#c8a84e,#f0d68a);transition:width 0.5s ease}
+</style></head><body>
+<div class="hf-timeline"><div class="hf-timeline-fill" id="timelineFill"></div></div>
+<div class="hf-scene" id="scene1"><div class="s1-bg"></div><div class="s1-logo"><span class="s1-logo-text">CCL</span></div><div class="s1-title">精工半轴</div><div class="s1-subtitle">■ 匠心制造 · 驱动未来 ■</div><div class="s1-tagline">— 中国高端商用车半轴领导品牌 —</div></div>
+<div class="hf-scene" id="scene2"><div class="s2-bg"></div><div class="s2-title">■■ 制作工艺 ■■</div><div class="s2-grid"><div class="s2-card"><div class="s2-icon forging">🔥</div><div class="s2-card-label">精密锻造</div><div class="s2-card-desc">万吨压力机<br>一次成型毛坯</div></div><div class="s2-card"><div class="s2-icon heat">🌡️</div><div class="s2-card-label">调质热处理</div><div class="s2-card-desc">精确控温淬火<br>均匀回火组织</div></div><div class="s2-card"><div class="s2-icon machining">⚙️</div><div class="s2-card-label">精密切削</div><div class="s2-card-desc">进口CNC机床<br>微米级公差</div></div><div class="s2-card"><div class="s2-icon detect">🔍</div><div class="s2-card-label">无损检测</div><div class="s2-card-desc">磁粉探伤 + 超声波<br>100%全检</div></div><div class="s2-card"><div class="s2-icon assembly">🔧</div><div class="s2-card-label">动平衡校验</div><div class="s2-card-desc">高速动平衡机<br>G6.3等级</div></div><div class="s2-card"><div class="s2-icon coating">🛡️</div><div class="s2-card-label">表面处理</div><div class="s2-card-desc">达克罗涂覆<br>盐雾≥480h</div></div></div><div class="s2-progress"><div class="s2-progress-bar"><div class="s2-progress-fill" id="s2ProgressFill"></div></div><div class="s2-step-label"><span>锻造</span><span>热处理</span><span>切削</span><span>检测</span><span>平衡</span><span>涂装</span></div></div></div>
+
+<div class="hf-scene" id="scene3"><div class="s3-bg"></div><div class="s3-title">■■ 产品优势 ■■</div><div class="s3-content">
+<div class="s3-product"><img src="ccl.jpg" alt="CCL" style="width:100%;height:100%;object-fit:cover;border-radius:18px"></div>
+<div class="s3-list" id="s3List"><div class="s3-item"><div class="s3-item-icon str">💪</div><div class="s3-item-text"><h4>超高强度</h4><p>采用40Cr/42CrMo优质合金钢，抗拉强度≥1200MPa，远超国标要求</p></div></div><div class="s3-item"><div class="s3-item-icon wear">🛡️</div><div class="s3-item-text"><h4>耐磨损</h4><p>花键部位中频淬火 + 达克罗防腐处理，表面硬度HRC 52-58</p></div></div><div class="s3-item"><div class="s3-item-icon life">⏱️</div><div class="s3-item-text"><h4>超长寿命</h4><p>台架疲劳试验≥120万次，实际使用寿命提升30%以上</p></div></div><div class="s3-item"><div class="s3-item-icon precise">🎯</div><div class="s3-item-text"><h4>高精度</h4><p>加工精度IT7级，同轴度≤0.03mm，运转平稳噪音低</p></div></div><div class="s3-item"><div class="s3-item-icon weight">⚖️</div><div class="s3-item-text"><h4>轻量化设计</h4><p>有限元优化结构，减重15%的同时保证强度不降低</p></div></div></div></div></div>
+
+<div class="hf-scene" id="scene4"><div class="s4-bg"></div><div class="s4-title">■■ 品牌包装 ■■</div><div class="s4-package-container">
+<div class="s4-box"><img src="ccl1.jpg" alt="CCL包装" style="width:100%;height:100%;object-fit:contain;border-radius:14px;padding:10px"></div>
+<div class="s4-info"><div class="s4-info-item"><span class="icon">📋</span><span class="text"><strong>防伪追溯</strong> — 每件产品独立二维码，全程可追溯</span></div><div class="s4-info-item"><span class="icon">📏</span><span class="text"><strong>标准封装</strong> — 专业防锈包装 + 定制泡沫固定</span></div><div class="s4-info-item"><span class="icon">🏭</span><span class="text"><strong>品牌背书</strong> — ISO/TS16949 认证，原厂品质保证</span></div><div class="s4-info-item"><span class="icon">🌐</span><span class="text"><strong>全球服务</strong> — 覆盖 50+ 国家，48h 快速响应</span></div></div></div></div>
+<div class="hf-nav" id="navDots"><button class="hf-dot active" data-scene="0"></button><button class="hf-dot" data-scene="1"></button><button class="hf-dot" data-scene="2"></button><button class="hf-dot" data-scene="3"></button></div>
+<button class="hf-cta" id="ctaBtn">📞 联系我们</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script>
+const scenes=[{id:'scene1',duration:5},{id:'scene2',duration:8},{id:'scene3',duration:8},{id:'scene4',duration:6}];
+let cur=0,timer=null;
+const f=document.getElementById('timelineFill'),d=document.querySelectorAll('.hf-dot'),c=document.getElementById('ctaBtn');
+function show(i){document.querySelectorAll('.hf-scene').forEach(e=>{e.style.opacity='0';e.style.pointerEvents='none'});
+const s=document.getElementById(scenes[i].id);s.style.opacity='1';s.style.pointerEvents='auto';
+d.forEach((x,j)=>x.classList.toggle('active',j===i));c.classList.toggle('show',i===3);cur=i;anim(i);auto();}
+function anim(i){const t=gsap.timeline();
+if(i===0){const bg=document.querySelector('#scene1 .s1-bg');
+for(let j=0;j<40;j++){const p=document.createElement('div');p.className='s1-particle';
+const sz=2+Math.random()*4;p.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;opacity:'+(0.2+Math.random()*0.5);
+bg.appendChild(p);t.to(p,{y:-100-Math.random()*200,opacity:0,duration:3+Math.random()*2,repeat:-1,delay:Math.random()*2,ease:'power1.out'},0);}
+t.from('#scene1 .s1-logo',{scale:0,rotation:-180,duration:1.2,ease:'back.out(1.7)'},0.3)
+.from('#scene1 .s1-logo-text',{opacity:0,duration:0.6},0.5)
+.from('#scene1 .s1-title',{y:40,opacity:0,duration:0.8,ease:'power3.out'},1.2)
+.from('#scene1 .s1-subtitle',{y:20,opacity:0,duration:0.6},1.8)
+.from('#scene1 .s1-tagline',{y:20,opacity:0,duration:0.6},2.4)
+.to('#scene1 .s1-subtitle',{opacity:0.3,duration:0.8,repeat:-1,yoyo:true},3);}
+if(i===1){const c=document.querySelectorAll('#scene2 .s2-card');c.forEach((x,j)=>{t.from(x,{y:40,opacity:0,scale:0.9,duration:0.5,ease:'back.out(1.4)'},j*0.15+0.2)});
+t.to('#s2ProgressFill',{width:'100%',duration:2.5,ease:'power1.inOut'},1);}
+if(i===2){t.from('#scene3 .s3-product',{x:-60,opacity:0,scale:0.8,duration:0.8,ease:'back.out(1.4)'},0.3);
+const it=document.querySelectorAll('#s3List .s3-item');it.forEach((x,j)=>{t.to(x,{opacity:1,x:0,duration:0.5,ease:'power3.out'},j*0.25+0.6)});
+t.to('#scene3 .s3-product',{y:-8,duration:2,repeat:-1,yoyo:true,ease:'sine.inOut'},0);}
+if(i===3){t.from('#scene4 .s4-box',{y:40,opacity:0,scale:0.9,duration:0.8,ease:'back.out(1.5)'},0.3)
+const it=document.querySelectorAll('#scene4 .s4-info-item');it.forEach((x,j)=>{t.to(x,{opacity:1,x:0,duration:0.5,ease:'power3.out'},j*0.25+1)});}}
+function auto(){if(timer)clearTimeout(timer);timer=setTimeout(()=>{show((cur+1)%scenes.length)},scenes[cur].duration*1000);
+let p=0;for(let i=0;i<cur;i++)p+=scenes[i].duration;f.style.width=((p+1)/scenes.reduce((a,b)=>a+b.duration,0)*100)+'%';}
+d.forEach((x,i)=>{x.addEventListener('click',()=>{if(timer)clearTimeout(timer);show(i)})});
+c.addEventListener('click',()=>{alert('感谢关注 CCL 精工半轴！\n咨询热线：15008681673')});
+scenes.forEach((s,i)=>{const e=document.getElementById(s.id);e.style.opacity=i===0?'1':'0';e.style.pointerEvents=i===0?'auto':'none'});
+anim(0);auto();
+document.addEventListener('keydown',(e)=>{if(timer)clearTimeout(timer);if(e.key==='ArrowRight')show((cur+1)%scenes.length);if(e.key==='ArrowLeft')show((cur-1+scenes.length)%scenes.length)});
+</script></body></html>
